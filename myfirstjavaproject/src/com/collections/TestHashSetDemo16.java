@@ -16,7 +16,7 @@ public class TestHashSetDemo16 {
 		names.size();
 		System.out.println("SIze  :"+names.size());
 		System.out.println("IS Empty "+names.isEmpty());
-		System.out.println("is it contain :"+ names.contains("loki"));
+		System.out.println("is it contain loki :"+ names.contains("loki"));
 	}
 
 }
